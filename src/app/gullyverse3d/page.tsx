@@ -31,7 +31,7 @@ export default function HomePage() {
         <div>
           <p className="eyebrow">Inside the studio</p>
           <h2>A private tool for one channel owner</h2>
-          <p>The studio application prepares original videos, submits owner-authorized releases and checks their performance. Google access identifies the correct YouTube channel, enables uploads and lets the owner read video statistics and Analytics reports. The studio also researches public comedy topics. Facebook and Instagram use separate authorizations.</p>
+          <p>The studio application prepares original videos, submits owner-authorized releases and checks their performance. Google access identifies the correct YouTube channel, enables uploads and lets the owner read video statistics and Analytics reports. We choose stories using original ideas and independent research we are permitted to use. Historical YouTube-derived rankings no longer guide those decisions. Facebook and Instagram use separate authorizations.</p>
           <p>This site explains the tool. Visitors cannot connect a Google account, upload a video or use the private application here.</p>
         </div>
         <aside id="contact">

@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import PolicyEffectiveDate from "../PolicyEffectiveDate";
 import StudioPage from "../StudioPage";
 
 export const metadata: Metadata = {
-  title: "Terms of service preview · GullyVerse3D",
+  title: "Terms of service · GullyVerse3D",
   description: "Terms for the GullyVerse3D information site and owner-only publishing application.",
 };
 
@@ -10,10 +11,10 @@ export default function TermsPage() {
   return (
     <StudioPage current="Terms">
       <article className="legal">
-        <p className="eyebrow">Studio information / Local draft</p>
+        <p className="eyebrow">Studio information</p>
         <h1>Terms of service</h1>
         <p className="lead">This site introduces GullyVerse3D, an independent Hindi animated comedy studio. It is not a public publishing service.</p>
-        <p className="notice">Local review copy. No effective date has been set.</p>
+        <PolicyEffectiveDate />
         <h2>Who can use the application?</h2>
         <p>Anyone can read these pages. The private automation tool is for the owner to manage the studio’s authorized channels. Visiting the site does not grant access to that tool, authorize a transfer of data, or give permission to publish on anyone’s behalf.</p>
         <h2>Videos and platform services</h2>
