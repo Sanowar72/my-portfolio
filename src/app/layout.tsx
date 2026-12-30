@@ -3,9 +3,12 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Md Sanowar Alam | Frontend Developer",
-  description: "Frontend Developer specializing in React Native & React.js. 3+ years building scalable mobile and web applications.",
+  description:
+    "Frontend Developer specializing in React Native & React.js. 3+ years building scalable mobile and web applications.",
+  verification: {
+    google: "l1O87Y3v6KAqYVN46HQR7Hxihh1pX075AQ23WnHyd6k",
+  },
 };
-
 export default function RootLayout({
   children,
 }: Readonly<{
