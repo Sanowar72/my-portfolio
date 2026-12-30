@@ -1,0 +1,360 @@
+/* Restore the source document defaults removed by Tailwind preflight. */
+
+:where(.gv3d-site) p {
+  margin-block: 1em;
+}
+
+:where(.gv3d-site) ul {
+  list-style: disc;
+  margin-block: 1em;
+  padding-inline-start: 40px;
+}
+
+:where(.gv3d-site) h1, :where(.gv3d-site) h2 {
+  font-weight: bold;
+}
+
+:where(.gv3d-site) a {
+  text-decoration: underline;
+}
+
+.gv3d-site {
+  color-scheme: dark;
+  --bg: #16131d;
+  --panel: #211c2b;
+  --ink: #fcf8ee;
+  --muted: #d2cbd8;
+  --accent: #ffda52;
+  --lilac: #d6b7ff;
+  --line: #55495f;
+  font: 100%/1.62 system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
+}
+
+:where(.gv3d-site) * {
+  box-sizing: border-box;
+}
+
+.gv3d-site {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+:where(.gv3d-site) a {
+  color: var(--lilac);
+  text-underline-offset: .23em;
+}
+
+:where(.gv3d-site) a:hover {
+  text-decoration: underline;
+  color: var(--accent);
+}
+
+:where(.gv3d-site) a:focus-visible, :where(.gv3d-site) main:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+:where(.gv3d-site) .skip {
+  position: absolute;
+  left: .65rem;
+  top: -8rem;
+  padding: .6rem 1rem;
+  background: #23182e;
+  z-index: 2;
+}
+
+:where(.gv3d-site) .skip:focus {
+  top: .5rem;
+}
+
+:where(.gv3d-site) .wrap {
+  width: min(72rem, calc(100% - 3rem));
+  margin-inline: auto;
+}
+
+:where(.gv3d-site) header, :where(.gv3d-site) footer {
+  border-block-end: 1px solid var(--line);
+}
+
+:where(.gv3d-site) .bar, :where(.gv3d-site) .foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-block: 1rem;
+}
+
+:where(.gv3d-site) .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  color: var(--ink);
+  font-size: 1.2rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+:where(.gv3d-site) .gold, :where(.gv3d-site) .dot {
+  color: var(--accent);
+}
+
+:where(.gv3d-site) .reel {
+  background: var(--accent);
+  color: #201620;
+  border-radius: .35rem;
+  line-height: 2rem;
+  padding: 0 .35rem;
+  transform: rotate(-5deg);
+  margin-right: .65rem;
+  font-size: .9rem;
+  letter-spacing: -.06em;
+}
+
+:where(.gv3d-site) nav {
+  display: flex;
+  gap: .25rem;
+}
+
+:where(.gv3d-site) nav a, :where(.gv3d-site) .foot a {
+  display: inline-block;
+  padding: .55rem .75rem;
+}
+
+:where(.gv3d-site) nav a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+:where(.gv3d-site) nav a[aria-current] {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  color: var(--ink);
+}
+
+:where(.gv3d-site) .hero {
+  display: grid;
+  grid-template-columns: 1.25fr .75fr;
+  align-items: center;
+  gap: 2rem;
+  padding-block: clamp(2rem,6vw,5rem);
+}
+
+:where(.gv3d-site) .eyebrow, :where(.gv3d-site) .ticket, :where(.gv3d-site) small {
+  font: 700 .78rem/1.5 ui-monospace,monospace;
+  text-transform: uppercase;
+  letter-spacing: .09em;
+  color: var(--lilac);
+}
+
+:where(.gv3d-site) h1, :where(.gv3d-site) h2, :where(.gv3d-site) b {
+  line-height: 1.12;
+}
+
+:where(.gv3d-site) h1 {
+  font-size: clamp(2.3rem,6vw,5.5rem);
+  letter-spacing: -.055em;
+  margin: .2em 0;
+}
+
+:where(.gv3d-site) h2 {
+  font-size: clamp(1.6rem,3vw,2.3rem);
+  letter-spacing: -.035em;
+  margin: .35em 0;
+}
+
+:where(.gv3d-site) .lead {
+  font-size: clamp(1.08rem,1.6vw,1.35rem);
+  max-width: 42rem;
+  color: var(--muted);
+}
+
+:where(.gv3d-site) .button {
+  display: inline-flex;
+  gap: 1rem;
+  border-radius: .4rem;
+  background: var(--accent);
+  padding: .75rem 1rem;
+  color: #21191d;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+:where(.gv3d-site) .button:hover {
+  color: #21191d;
+}
+
+:where(.gv3d-site) .poster {
+  isolation: isolate;
+  position: relative;
+  background: repeating-linear-gradient(-40deg,transparent 0 14px,#6b4399 15px 16px),#52357d;
+  border: 2px solid var(--lilac);
+  border-radius: .75rem;
+  padding: 1rem 1.25rem;
+  display: grid;
+  gap: 1rem;
+  box-shadow: 5px 5px 0 var(--accent);
+}
+
+:where(.gv3d-site) .poster strong {
+  font-size: clamp(2.5rem,5vw,4.5rem);
+  line-height: 1.25;
+  color: var(--ink);
+  text-shadow: 3px 3px 0 #33174f;
+}
+
+:where(.gv3d-site) .poster strong span {
+  color: var(--accent);
+}
+
+:where(.gv3d-site) .ticket {
+  color: #fff3d3;
+}
+
+:where(.gv3d-site) .bottom {
+  border-top: 1px dashed #d3badf;
+  padding-top: .5rem;
+}
+
+:where(.gv3d-site) .cards, :where(.gv3d-site) .split {
+  display: grid;
+  gap: 1rem;
+}
+
+:where(.gv3d-site) .cards {
+  grid-template-columns: repeat(3,1fr);
+  margin: 1.2rem 0 2.2rem;
+}
+
+:where(.gv3d-site) .cards a, :where(.gv3d-site) aside, :where(.gv3d-site) .notice {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: .55rem;
+  padding: 1.2rem;
+}
+
+:where(.gv3d-site) .cards a {
+  display: grid;
+  gap: .4rem;
+  text-decoration: none;
+  color: var(--muted);
+}
+
+:where(.gv3d-site) .cards a:hover {
+  border-color: var(--accent);
+}
+
+:where(.gv3d-site) .cards b {
+  color: var(--ink);
+  font-size: 1.45rem;
+}
+
+:where(.gv3d-site) .split {
+  border-top: 1px solid var(--line);
+  grid-template-columns: 1.5fr 1fr;
+  align-items: start;
+  padding-block: 2rem 3rem;
+  gap: clamp(1rem,4vw,3rem);
+}
+
+:where(.gv3d-site) .legal {
+  max-width: 49rem;
+  padding: 2.5rem 0 3rem;
+  margin: auto;
+}
+
+:where(.gv3d-site) .legal h1 {
+  font-size: clamp(2.45rem,5vw,4rem);
+}
+
+:where(.gv3d-site) .legal h2 {
+  font-size: 1.55rem;
+  margin-top: 1.8em;
+}
+
+:where(.gv3d-site) .legal code {
+  overflow-wrap: anywhere;
+  color: var(--accent);
+}
+
+:where(.gv3d-site) .legal p, :where(.gv3d-site) .legal li, :where(.gv3d-site) .split p:not(.eyebrow) {
+  color: var(--muted);
+}
+
+:where(.gv3d-site) .notice {
+  border-left: 4px solid var(--accent);
+}
+
+:where(.gv3d-site) footer {
+  border-block: 1px solid var(--line);
+  font-size: .93rem;
+}
+
+:where(.gv3d-site) .foot {
+  color: var(--muted);
+}
+
+:where(.gv3d-site) .foot a {
+  padding: .5rem .2rem;
+}
+
+:where(.gv3d-site) #channels, :where(.gv3d-site) #requests {
+  scroll-margin-block: 1rem;
+}
+
+:where(.gv3d-site) .cards a:focus-visible, :where(.gv3d-site) .button:focus-visible {
+  outline-offset: 4px;
+}
+
+@media (max-width:44rem) {
+
+  :where(.gv3d-site) .hero, :where(.gv3d-site) .split, :where(.gv3d-site) .cards {
+    grid-template-columns: 1fr;
+  }
+
+  :where(.gv3d-site) .hero {
+    gap: 1.4rem;
+  }
+
+  :where(.gv3d-site) .poster {
+    max-width: 28rem;
+  }
+
+  :where(.gv3d-site) .cards {
+    gap: .65rem;
+  }
+
+  :where(.gv3d-site) .cards a {
+    padding: 1rem;
+  }
+
+  :where(.gv3d-site) .wrap {
+    width: calc(100% - 2rem);
+  }
+
+  :where(.gv3d-site) .bar {
+    gap: .25rem;
+  }
+
+  :where(.gv3d-site) .foot {
+    align-items: start;
+  }
+
+  :where(.gv3d-site) .hero h1 {
+    font-size: clamp(2rem,10vw,3.75rem);
+  }
+}
+
+@media (max-width:25rem) {
+
+  :where(.gv3d-site) nav a {
+    padding: .55rem;
+  }
+
+  :where(.gv3d-site) .legal {
+    padding-top: 1.5rem;
+  }
+}
